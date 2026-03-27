@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ana Sayfa</title>
+    <style>
+        body { text-align: center; padding-top: 100px; font-family: sans-serif; background: #eee; }
+        .welcome-box { background: white; padding: 50px; display: inline-block; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+    <div class="welcome-box">
+        <h1>Hoşgeldin, <span id="user"></span>!</h1>
+        <p>Başarıyla giriş yaptın.</p>
+        <button onclick="localStorage.clear(); window.location.href='girisYapEkrani.html'">Çıkış Yap</button>
+    </div>
+    <script>
+        document.getElementById("user").innerText = localStorage.getItem("isim1").toUpperCase();
+    </script>
+</body>
+</html>
